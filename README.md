@@ -1,0 +1,1 @@
+This Java-based ATM Management System is a console application developed using object-oriented principles. It allows users to securely authenticate using a PIN, perform banking operations such as balance inquiry, deposit, withdrawal, PIN change, and view transaction history through a menu-driven interface.
